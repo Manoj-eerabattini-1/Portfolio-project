@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            /* height: 100%; */
+            margin: 0;
+            background-color: rgb(0, 0, 33);
+            color: white;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 90px;
+            background-color: rgb(18, 18, 61);
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            list-style-type: none;
+            margin: 0 23px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white
+        }
+
+        nav ul li a:hover {
+            color: rgb(166, 166, 227);
+            font-size: 1.01rem;
+        }
+        /* main {
+            flex: 1;
+        } */
+
+        main hr {
+            border: 0;
+            background: rgb(137, 137, 201);
+            height: 1.2px;
+            margin: 22px 83px;
+        }
+
+        .left {
+            font-size: 1.5rem;
+        }
+
+        .firstSection {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin: 65px 0;
+            margin-bottom: 188px;
+        }
+
+        .firstSection>div {
+            width: 30%;
+            /* background-color: red; */
+        }
+
+        .leftSection {
+            font-size: 2rem;
+            /* margin: 50px 0; */
+        }
+        .leftSection .buttons {
+            padding: 100px px;
+        }
+        .leftSection .btn{
+            padding: 15px 25px;
+            background: #1e2167;
+            color: white;
+            border: 1px solid white;
+            border-radius: 7px;
+            font-size: 14px;
+            cursor: pointer;
+            margin: 7px;
+        }
+
+        .rightSection img {
+            width: 80%;
+        }
+
+        .purple {
+            color: rgb(175, 130, 217)
+        }
+
+        .text-gray {
+            color: gray;
+        }
+
+        #element {
+            color: rgb(175, 130, 217)
+        }
+
+        .secondSection {
+            max-width: 80vw;
+            margin: auto;
+            height: 122vh;
+        }
+
+        .secondSection h1 {
+            font-size: 1.9rem;
+        }
+
+        .secondSection .box {
+            background: white;
+            width: 80vw;
+            height: 2px;
+            margin: 56px 0;
+            display: flex;
+        }
+
+        .secondSection .vertical {
+            height: 93px;
+            width: 1px;
+            background-color: white;
+            margin: 0 100px;
+        }
+
+        .image-top {
+            width: 62px;
+            top: -61px;
+            left: -28px;
+            position: relative;
+        }
+
+        .vertical-title {
+            position: relative;
+            top: 30px;
+            left: -18px;
+            font-size: 14px;
+        }
+
+        .vertical-desc {
+            font-size: 12px;
+            position: relative;
+            top: 35px;
+            left: -22px;
+            color: grey;
+            width: 189px;
+        }
+        footer {
+            background-color: rgb(79, 16, 180);
+            /* height: 233px; */
+        }
+        /* .wrapper {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            } */
+        .footer {
+            display: flex;
+            padding: 23px 122px;
+            justify-content: space-evenly;
+        }
+        .footer ul {
+            list-style-type: none;
+        }
+        .footer > div {
+            width: 223px;
+        }
+        footer .footer-rights {
+            text-align: center;
+            color: grey;
+            padding: 12px 0;
+        }
+    </style>
+</head>
+<!-- <div class="wrapper"> -->
+<body>
+    <header>
+        <nav>
+            <div class="left">Manoj's Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About</a></li>
+                    <li><a href="/">Projects</a></li>
+                    <li><a href="/">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="firstSection">
+            <div class="leftSection">
+                Hi, My name is <span class="purple">Manoj</span>
+                <div>and I am a passionate</div>
+                <!-- <div>Web Developer</div> -->
+                <span id="element"></span>
+                <br>
+                <div class="buttons">
+                    <button class="btn">Resume</button>
+                    <button class="btn">GitHub</button>
+                </div>
+            </div>
+            <div class="rightSection">
+                <img src="pic.png" alt="">
+            </div>
+        </section>
+        <hr>
+        <section class="secondSection">
+            <span class="text-gray">What I have done so far</span>
+            <h1>Work Experience</h1>
+
+            <div class="box">
+                <div class="vertical">
+                    <img class="image-top" src="dev1.png" alt="">
+                    <div class="vertical-title">
+                        Beginner Programmer (2024)
+                    </div>
+                    <div class="vertical-desc">
+                        PlaceHolder for description, a bried description of 2-3 sentences.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="dev1.png" alt="">
+                    <div class="vertical-title">
+                        React Developer (2025)
+                    </div>
+                    <div class="vertical-desc">
+                        PlaceHolder for description, a brief description of 2-3 sentences.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="dev1.png" alt="">
+                    <div class="vertical-title">
+                        FrontEnd Developer (2025)
+                    </div>
+                    <div class="vertical-desc">
+                        PlaceHolder for description, a brief description of 2-3 sentences.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="dev1.png" alt="">
+                    <div class="vertical-title">
+                        Backend Developer (Coming Soon)
+                    </div>
+                    <div class="vertical-desc">
+                        PlaceHolder for description, a brief description of 2-3 sentences.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="dev1.png" alt="">
+                    <div class="vertical-title">
+                        FullStack Developer (Coming Soon)
+                    </div>
+                    <div class="vertical-desc">
+                        PlaceHolder for description, a brief description of 2-3 sentences.
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+
+    <footer>
+        <div class="footer">
+            <div class="footer-first">
+                <h3>Manoj's Developer Portfolio</h3>
+            </div>
+            <div class="footer-second">
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Projects</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+            <div class="footer-third">
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Projects</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+            <div class="footer-fourth">
+                <ul>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Projects</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-rights">
+            Copyright &#169; www.manojportfolio.com | All rights reserved
+        </div>
+    </footer>
+
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <!-- Setup and start animation! -->
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Web Developer', 'AI Developer', 'Video Editor'],
+            typeSpeed: 50,
+        });
+    </script>
+</body>
+<!-- </div> -->
+
+</html>
